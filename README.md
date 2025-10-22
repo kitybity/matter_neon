@@ -1,8 +1,7 @@
 # MatterNeon
 
-Matter firmware for [LaskaKit ESP Neon Shield](https://github.com/LaskaKit/ESP_Neon_Shield/blob/main/README.md)  
-Controlled by [LaskaKit ESP32 Dev Kit](https://github.com/LaskaKit/ESP32-DEVKit/blob/main/README.md)  
-Buy from [LaskaKit](https://laskakit.cz)
+Matter firmware for [LaskaKit ESP Neon Shield](https://github.com/LaskaKit/ESP_Neon_Shield/blob/main/README.md) and [LaskaKit ESP32 Dev Kit](https://github.com/LaskaKit/ESP32-DEVKit/blob/main/README.md)  
+Available from [LaskaKit](https://laskakit.cz)
 
 Licensed under the Apache License, Version 2.0  
 Author: Martin Maly — https://github.com/maly
