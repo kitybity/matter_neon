@@ -1,0 +1,1 @@
+void buttonEmu(void (*callback)(void));
